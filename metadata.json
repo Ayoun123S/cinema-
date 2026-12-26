@@ -1,0 +1,6 @@
+{
+  "name": "Grand Marquee",
+  "description": "A multiplayer 3D cinema browser game where friends join via room code, meet outside under the glowing marquee, walk inside freely, sit in velvet seats, and watch top 2026 Sliker Kick clips together like a movie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
